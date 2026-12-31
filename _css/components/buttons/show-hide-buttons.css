@@ -9,6 +9,7 @@
     background-color: var(--w3c-blue);
     color: var(--pure-white);
     content: "–";
+    content: "–" / "";
     font-weight: bold;
     margin-inline-start: .5em;
     padding: .3em;
@@ -25,6 +26,7 @@
   }
   &[aria-expanded=false]:after {
     content: "+";
+    content: "+" / "";
   }
  /* &.button-inline:after {
     margin-inline-start: .2em;
